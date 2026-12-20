@@ -18,6 +18,14 @@
     {{- end }}
     {{- end }}
 
+    {{- with .Params.hero }}
+    {{- if fileExists (printf "static%s" .src) }}
+    <figure class="msd-home-hero">
+      <img src="{{ .src | relURL }}" alt="{{ .alt }}" fetchpriority="high" />
+    </figure>
+    {{- end }}
+    {{- end }}
+
     {{- with .Params.tagline }}
     <h1 class="msd-tagline">{{ . }}</h1>
     {{- end }}

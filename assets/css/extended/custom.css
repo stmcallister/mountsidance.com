@@ -423,6 +423,23 @@ h1, h2, h3, h4,
     background: var(--msd-blush);
 }
 
+/* Banner photo at the top of the home page */
+.msd-home-hero {
+    margin: 0 0 2rem;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: var(--msd-shadow);
+    border-bottom: 4px solid var(--msd-red);
+}
+
+.msd-home-hero img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    object-position: center 60%;
+}
+
 /* Featured camp flyer at the top of the home page */
 .msd-home-camp {
     margin-bottom: 2.75rem;

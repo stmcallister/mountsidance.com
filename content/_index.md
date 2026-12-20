@@ -2,6 +2,10 @@
 title: "Mount Si Dance Team"
 # Show the camp flyer (from camps.md) at the top of the home page. Set to false after camp.
 feature_camp: false
+# Banner photo at the top of the home page (a file in static/). Remove to hide it.
+hero:
+  src: "/images/gallery/football-2026-lineup-1.jpg"
+  alt: "Mount Si Dance lined up with red poms on the football field at night"
 tagline: "Character · Accountability · Teamwork · Strength"
 ---
 
