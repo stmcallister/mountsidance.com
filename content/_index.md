@@ -1,7 +1,7 @@
 ---
 title: "Mount Si Dance Team"
 # Show the camp flyer (from camps.md) at the top of the home page. Set to false after camp.
-feature_camp: true
+feature_camp: false
 tagline: "Character · Accountability · Teamwork · Strength"
 ---
 
